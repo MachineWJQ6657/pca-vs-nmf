@@ -1,0 +1,21 @@
+# Python packages for the STOR 565 NMF-vs-PCA project notebook (STOR565_Project.ipynb).
+#
+# Lower bounds are the oldest versions with which the saved outputs were produced
+# (NumPy 2.3.2, scikit-learn 1.6.1) or a feature requirement (Matplotlib >= 3.5 for
+# layout="constrained"). The versions of the last full run are listed in README.md
+# ("Tested environment").
+
+numpy>=2.3
+scipy
+pandas
+matplotlib>=3.5
+scikit-learn>=1.6
+threadpoolctl
+
+# To open and run the notebooks:
+jupyterlab
+ipykernel
+
+# Optional: re-execute a notebook from the command line
+# (python -m nbconvert --to notebook --execute <notebook>.ipynb)
+nbconvert
